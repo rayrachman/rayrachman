@@ -97,12 +97,12 @@
 
 ### ⭐ Featured Projects
 
-#### 🥗 NutriScale SPPG — Nutrition Analytics Platform
+#### 🥗 Nutriscale SPPG — Nutrition & SPPG Operations Platform
 
-A deployed **Streamlit application** designed to support nutrition planning, food database management, macro-nutrient calculation, daily reporting, and data visualization using **1,200+ Indonesian food records**.
+An interactive **Streamlit & Desktop application** built to streamline daily nutrition planning, 2-week menu cycling, food safety temperature logging, automated AKG validation, and official A4 Word reporting using **1,200+ Indonesian food records (TKPI)**.
 
 **Focus:**
-`Python` `Pandas` `SQLite` `Data Processing` `Data Visualization` `Streamlit` `Deployment`
+`Python` `Pandas` `SQLite` `Data Processing` `Automated Reporting` `Streamlit` `Deployment`
 
 🌐 **[Live Demo](https://nutriscale.streamlit.app)**
 
